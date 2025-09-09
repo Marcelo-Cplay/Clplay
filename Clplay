@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLPLAY - Links Oficiais</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #000000;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 40px 20px 20px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 10px 0;
+      color: #00aaff;
+      text-shadow: 0px 0px 8px rgba(0,170,255,0.7);
+    }
+    header p {
+      font-size: 1rem;
+      opacity: 0.8;
+    }
+    .links {
+      margin-top: 30px;
+    }
+    .btn {
+      display: block;
+      margin: 15px auto;
+      padding: 15px 25px;
+      width: 85%;
+      max-width: 350px;
+      background: #00aaff;
+      color: white;
+      text-decoration: none;
+      font-size: 1.2rem;
+      border-radius: 12px;
+      transition: 0.3s;
+      font-weight: bold;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.5);
+    }
+    .btn:hover {
+      background: #0084d6;
+      transform: scale(1.05);
+    }
+    .pix-box {
+      background: #111111;
+      border: 2px solid #00aaff;
+      padding: 20px;
+      margin: 25px auto;
+      width: 90%;
+      max-width: 400px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.5);
+    }
+    .pix-box h2 {
+      color: #00aaff;
+      margin-bottom: 15px;
+    }
+    .pix-box img {
+      width: 200px;
+      margin: 15px auto;
+      display: block;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      font-size: 0.8rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CLPLAY</h1>
+    <p>Todos os links oficiais em um só lugar ⚡</p>
+  </header>
+
+  <main class="links">
+    <a href="https://wa.me/5519995167804" class="btn">💬 WhatsApp Oficial</a>
+    <a href="https://nubank.com.br/pagar/60.529.087000110" class="btn">💳 Pagar com Nubank</a>
+    <a href="https://instagram.com/marcelo.oliveira378" class="btn">📲 Instagram Oficial</a>
+  </main>
+
+  <section class="pix-box">
+    <h2>🔑 Pagamento via Pix</h2>
+    <p>Escaneie o QR Code abaixo para pagar diretamente:</p>
+    <img src="pix-qrcode.png" alt="QR Code Pix Nubank">
+    <p>Ou copie a chave Pix (CNPJ): <br><b>60.529.087/0001-10</b></p>
+  </section>
+
+  <footer>
+    <p>© 2025 CLPLAY - Links oficiais</p>
+  </footer>
+</body>
+</html>
